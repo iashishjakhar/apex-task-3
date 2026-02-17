@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 3 - Advanced Styling & JavaScript</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Linking CSS -->
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+<header>
+    <h1>Advanced Styling and JavaScript</h1>
+</header>
+
+<!-- ========== IMAGE CAROUSEL SECTION ========== -->
+<section class="carousel-section">
+    <h2>Image Carousel</h2>
+
+    <div class="carousel">
+        <img id="carouselImage" src="https://picsum.photos/800/400?random=1" alt="carousel">
+        
+        <div class="carousel-buttons">
+            <button onclick="previousImage()">Previous</button>
+            <button onclick="nextImage()">Next</button>
+        </div>
+    </div>
+</section>
+
+<!-- ========== API FETCH SECTION ========== -->
+<section class="api-section">
+    <h2>Random Joke (API Fetch)</h2>
+    
+    <div class="api-box">
+        <p id="jokeText">Click the button to load a joke...</p>
+        <button onclick="getJoke()">Get Joke</button>
+    </div>
+</section>
+
+<!-- Linking JavaScript -->
+<script src="script3.js"></script>
+
+</body>
+</html>
